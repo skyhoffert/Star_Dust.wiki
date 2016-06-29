@@ -1,0 +1,3 @@
+Welcome to the Star_Dust wiki!
+
+Star Dust is a game ...
