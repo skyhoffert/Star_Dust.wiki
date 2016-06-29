@@ -1,0 +1,7 @@
+Role Ideas:
+ - Passive Harvester
+ - Aggressive Harvester
+ - Attacker
+ - Defender
+ - Engineer
+ - Support
