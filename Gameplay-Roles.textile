@@ -5,3 +5,8 @@ Role Ideas:
  - Defender
  - Engineer
  - Support
+
+** TODO **
+Decide how these roles will be distinct, do you choose a "character" to play as, or do you purchase items?
+Further expand on any roles decided on
+** TODO **
